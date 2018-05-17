@@ -4,7 +4,7 @@ mục đích marketing khác nhau tùy thuộc vào từng doanh nghiệp. Qua m
 nhắn gửi đi, tên thương hiệu sẽ được gắn ở phần tiêu đề thay vì những con số
 nhàm chán.
 
-<p style="align:center">![](http://mobile.aztech.com.vn/wp-content/uploads/2017/07/dich-vu-sms-brandname1.jpg)</p>
+<p align="center"><img src="https://i.imgur.com/1nqba4U.jpg" alt="SMS BrandName là gì"/></p>
 
 ## SMS BrandName được áp dụng như thế nào?
 
