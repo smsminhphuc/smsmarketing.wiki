@@ -1,4 +1,4 @@
-**SMS Brandname** hay còn được gọi **tin nhắn thương hiệu** là một giải pháp marketing
+**[SMS Brandname](https://smsminhphuc.vn)** hay còn được gọi **tin nhắn thương hiệu** là một giải pháp marketing
 thông qua tin nhắn - dịch vụ gửi tin nhắn từ một phía tới nhiều người với những
 mục đích marketing khác nhau tùy thuộc vào từng doanh nghiệp. Qua mỗi tin
 nhắn gửi đi, tên thương hiệu sẽ được gắn ở phần tiêu đề thay vì những con số
@@ -15,6 +15,8 @@ nhàm chán.
 * Các Công ty Bưu chính, chuyển phát nhanh báo phát, báo nhận bưu phẩm 
 * Các hãng Hàng không gửi thông báo mã số vé điện tử, báo trễ giờ bay…
 * Các đơn vị kinh doanh thương mại điện tử: thông báo các chương trình khuyến mãi, giảm giá, xác nhận đơn hàng, giao hàng....
+
+* Xem thêm: [Top 3 website cung cấp dịch vụ SMS Brandname uy tín nhất](https://gitlab.com/tuanbuffalo/smsmarketing/wikis/Top-3-Website-Cung-Cap-Dich-Vu-SMS-BrandName-Uy-Tin-Nhat) hiện nay.
 
 ## Sự khác nhau giữa Brandname quảng cáo và Brandname CSKH
 | Brandname Quảng Cáo  | Brandname CSKH |
@@ -33,6 +35,8 @@ nhàm chán.
 * Khả năng tin nhắn gửi đi chắc chắn được đọc là 100%, tỉ lệ giữ tin nhắn và giới thiệu cho bạn bè cao.
 * Với chi phí thấp và thời gian gửi nhanh, chúng ta có thể bắt đầu chiến dịch sms marketing với chi phí nhỏ.
 * Là kênh Direct Marketing hiệu quả, chăm sóc khách hàng chuyên nghiệp, tốc độ và có thể đo lượng phản ứng của khách hàng.
+
+* Xem thêm: [Dịch vụ SMS Brandname Minh Phúc](https://sites.google.com/view/dich-vu-sms-minh-phuc/home) Và Những Ưu Đãi Không Thể Bỏ Qua.
 
 ## Lợi ích của Doanh nghiệp khi sử dụng dịch vụ Marketing bằng SMS Brandname.
 
