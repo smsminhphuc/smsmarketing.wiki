@@ -36,7 +36,7 @@ nhàm chán.
 * Với chi phí thấp và thời gian gửi nhanh, chúng ta có thể bắt đầu chiến dịch sms marketing với chi phí nhỏ.
 * Là kênh Direct Marketing hiệu quả, chăm sóc khách hàng chuyên nghiệp, tốc độ và có thể đo lượng phản ứng của khách hàng.
 
-* Xem thêm: [Kênh Youtube Chính Thức Của SMS BrandName Minh Phúc](https://www.youtube.com/watch?v=sjVodoN5wb0&t=50s).
+* Xem thêm Kênh Youtube Chính Thức Của SMS BrandName Minh Phúc: [https://www.youtube.com/watch?v=sjVodoN5wb0&t=50s](https://www.youtube.com/watch?v=sjVodoN5wb0&t=50s).
 
 ## Lợi ích của Doanh nghiệp khi sử dụng dịch vụ Marketing bằng SMS Brandname.
 
