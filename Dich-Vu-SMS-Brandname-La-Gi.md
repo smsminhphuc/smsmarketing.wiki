@@ -16,7 +16,7 @@ nhàm chán.
 * Các hãng Hàng không gửi thông báo mã số vé điện tử, báo trễ giờ bay…
 * Các đơn vị kinh doanh thương mại điện tử: thông báo các chương trình khuyến mãi, giảm giá, xác nhận đơn hàng, giao hàng....
 
-* Xem thêm: [Top 3 website cung cấp dịch vụ SMS Brandname uy tín nhất](https://gitlab.com/tuanbuffalo/smsmarketing/wikis/Top-3-Website-Cung-Cap-Dich-Vu-SMS-BrandName-Uy-Tin-Nhat) hiện nay.
+* Xem thêm: [Fanpage Chính Thức Của SMS Minh Phúc](https://www.facebook.com/SMSMinhphuc.vn/).
 
 ## Sự khác nhau giữa Brandname quảng cáo và Brandname CSKH
 | Brandname Quảng Cáo  | Brandname CSKH |
@@ -36,7 +36,7 @@ nhàm chán.
 * Với chi phí thấp và thời gian gửi nhanh, chúng ta có thể bắt đầu chiến dịch sms marketing với chi phí nhỏ.
 * Là kênh Direct Marketing hiệu quả, chăm sóc khách hàng chuyên nghiệp, tốc độ và có thể đo lượng phản ứng của khách hàng.
 
-* Xem thêm: [Dịch vụ SMS Brandname Minh Phúc](https://sites.google.com/view/dich-vu-sms-minh-phuc/home) Và Những Ưu Đãi Không Thể Bỏ Qua.
+* Xem thêm: [Kênh Youtube Chính Thức Của SMS BrandName Minh Phúc](https://www.youtube.com/channel/UCJ2DKAfqDpkJ09_MQgIALqw).
 
 ## Lợi ích của Doanh nghiệp khi sử dụng dịch vụ Marketing bằng SMS Brandname.
 
