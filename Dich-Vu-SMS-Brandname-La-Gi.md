@@ -1,4 +1,4 @@
-**[SMS Marketing](https://smsminhphuc.vn)** hay còn được gọi **tin nhắn thương hiệu** là một giải pháp marketing
+**SMS Brandname** hay còn được gọi **tin nhắn thương hiệu** là một giải pháp marketing
 thông qua tin nhắn - dịch vụ gửi tin nhắn từ một phía tới nhiều người với những
 mục đích marketing khác nhau tùy thuộc vào từng doanh nghiệp. Qua mỗi tin
 nhắn gửi đi, tên thương hiệu sẽ được gắn ở phần tiêu đề thay vì những con số
@@ -33,7 +33,7 @@ nhàm chán.
 * Khẳng định được uy tín và tăng độ tin cậy của khách hàng đối với thương hiệu.
 * Đưa thương hiệu đến gần hơn với các khách hàng mới.
 * Khả năng tin nhắn gửi đi chắc chắn được đọc là 100%, tỉ lệ giữ tin nhắn và giới thiệu cho bạn bè cao.
-* Với chi phí thấp và thời gian gửi nhanh, chúng ta có thể bắt đầu chiến dịch sms marketing với chi phí nhỏ.
+* Với chi phí thấp và thời gian gửi nhanh, chúng ta có thể bắt đầu chiến dịch **[sms marketing](https://smsminhphuc.vn)** với chi phí nhỏ.
 * Là kênh Direct Marketing hiệu quả, chăm sóc khách hàng chuyên nghiệp, tốc độ và có thể đo lượng phản ứng của khách hàng.
 
 * Xem thêm Kênh Youtube Chính Thức Của SMS BrandName Minh Phúc: [https://www.youtube.com/watch?v=sjVodoN5wb0&t=50s](https://www.youtube.com/watch?v=sjVodoN5wb0&t=50s).
